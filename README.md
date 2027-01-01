@@ -904,3 +904,8 @@ Em dispositivos com mouse, a largura da janela durante a partida acompanha a alt
 ### Continuidade musical
 
 A música acompanha a navegação sem reiniciar: o tema escolhido na primeira ativação do som permanece durante a sessão, inclusive em pausa, configurações e resultados. As nove composições continuam disponíveis como temas de entrada. Silenciar ou ocultar a aba guarda o ponto da faixa para a próxima interação; recarregar a página começa uma nova sessão. As pistas sonoras dos jogos e os volumes independentes são preservados.
+
+
+## Direitos autorais e atribuição
+
+© 2026–2027 Luigi Scofano de Araujo, quanto aos materiais originais de sua titularidade. A [licença MIT](LICENSE) permanece inalterada, com os avisos exigidos pelo seu texto. Veja o [escopo de direitos, créditos e procedência](COPYRIGHT.md). Direitos e licenças de terceiros, permissões anteriores e exceções legais continuam respeitados. Não há alegação de registro de marca.
